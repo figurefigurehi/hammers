@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.hammers.mixin","compatibilityLevel":"JAVA_21","mixins":["PlayerMixin","AnvilMenuMixin","ItemCombinerMenuAccessor"],"injectors":{"defaultRequire":1}}
